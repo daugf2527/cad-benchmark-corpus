@@ -1,0 +1,3 @@
+external-corpus/
+*.pyc
+__pycache__/

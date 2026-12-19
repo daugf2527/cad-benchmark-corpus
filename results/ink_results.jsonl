@@ -1,0 +1,33 @@
+{"file": "/home/ubuntu/reviewtmp/corpus/src/AutoCAD-Control-Engineering/examples/electrical/03_house_electrical_layout.dwg", "ours_ink": 0.0483, "qcad_ink": 0.0, "qpdf": "5_03_house_electrical_layout.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/Switch-Circuit_Design.dwg", "ours_ink": 0.0557, "qcad_ink": 0.0, "qpdf": "8_Switch-Circuit_Design.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/electric circuit diagram01_BlueVersion.dwg", "ours_ink": 0.0277}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/electric circuit diagram01_Mesh_Design.dwg", "ours_ink": 0.0201}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/electric circuit diagram01_Raw_Design_BlueVersion.dwg", "ours_ink": 0.0582}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/full_building_layout_with_Electrical_wiring.dwg", "ours_ink": 0.0857, "qcad_ink": 0.0093, "qpdf": "9_full_building_layout_with_Electrical_wir.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/projectname_floor1_electrical_plan.dwg", "ours_ink": 0.0741, "qcad_ink": 0.0106, "qpdf": "1_projectname_floor1_electrical_plan.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/aem-autocad-design/residential_floor_plan.dwg", "ours_ink": 0.037, "qcad_ink": 0.0, "qpdf": "5_residential_floor_plan.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-data/data/baseline-sample.dwg", "ours_ink": 0.0294, "qcad_ink": 0.0001, "qpdf": "2_baseline-sample.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-data/data/canteen.dwg", "ours_ink": 0.1548, "qcad_ink": 0.0968, "qpdf": "0_canteen.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-data/data/lockers.dwg", "ours_ink": 0.0905, "qcad_ink": 0.001, "qpdf": "8_lockers.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-data/data/map-of-uae.dwg", "ours_ink": 0.0582, "qcad_ink": 0.0622, "qpdf": "8_map-of-uae.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-intelligent-recognizer/ALL-PLAN-S.dwg", "ours_ink": 0.0944, "qcad_ink": 0.0409, "qpdf": "4_ALL-PLAN-S.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-intelligent-recognizer/ALL-PLAN.dwg", "ours_ink": 0.0635, "qcad_ink": 0.0409, "qpdf": "4_ALL-PLAN-S.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-intelligent-recognizer/\u5256\u7acb\u9762.dwg", "ours_ink": 0.1224}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-sample-tests/bai_a/CST-A-001_mounting_plate.dwg", "ours_ink": 0.0431, "qcad_ink": 0.0, "qpdf": "7_CST-A-001_mounting_plate.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/cad-sample-tests/bai_c/CST-C-001_step_bearing.dwg", "ours_ink": 0.0487, "qcad_ink": 0.0, "qpdf": "6_CST-C-001_step_bearing.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/libredwg/test/test-data/2013/gh44-error.dwg", "ours_ink": 0.0576, "qcad_ink": 0.0009, "qpdf": "0_gh44-error.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/libredwg/test/test-data/2018/Dynblocks.dwg", "ours_ink": 0.0295, "qcad_ink": 0.0191, "qpdf": "6_Dynblocks.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1014.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "2_sample_AC1014.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1015.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "1_sample_AC1015.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1018.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "8_sample_AC1018.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1021.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "5_sample_AC1021.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1024.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "9_sample_AC1024.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1027.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "7_sample_AC1027.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/acadsharp/sample_AC1032.dwg", "ours_ink": 0.0201, "qcad_ink": 0.0, "qpdf": "6_sample_AC1032.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/libredwg/Dynblocks.dwg", "ours_ink": 0.0295, "qcad_ink": 0.0191, "qpdf": "6_Dynblocks.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/mlightcad/canteen.dwg", "ours_ink": 0.1548, "qcad_ink": 0.0968, "qpdf": "0_canteen.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/mlightcad/lockers.dwg", "ours_ink": 0.0905, "qcad_ink": 0.001, "qpdf": "8_lockers.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/public-manifest/mlightcad/map-of-uae.dwg", "ours_ink": 0.0582, "qcad_ink": 0.0622, "qpdf": "8_map-of-uae.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/vjmap-playground/assets/data/example.dwg", "ours_ink": 0.0521, "qcad_ink": 0.0016, "qpdf": "4_example_2004.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/vjmap-playground/assets/data/gym.dwg", "ours_ink": 0.1318, "qcad_ink": 0.0336, "qpdf": "4_gym.pdf"}
+{"file": "/home/ubuntu/reviewtmp/corpus/src/vjmap-playground/assets/data/worldmap.dwg", "ours_ink": 0.0801, "qcad_ink": 0.0023, "qpdf": "9_worldmap.pdf"}
