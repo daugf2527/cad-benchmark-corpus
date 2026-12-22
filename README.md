@@ -17,6 +17,18 @@ software (DWG/DXF), assembled during a comparative audit of
 - **`manifests/restricted-corpus-files.txt`** — 168 additional benchmark files that
   are NOT redistributed here for license reasons (GPL project test data, or upstream
   repos with no license grant).
+- **`manifests/extra-restricted-2026-12.jsonl`** — metadata-only index (581 entries,
+  no binaries) of additional GPL, no-license, or unverified-provenance external sets
+  excluded from direct redistribution (`qcad`, `libredwg`, `nextgis/dwg_samples`,
+  `electronics_dxf`, `gis_china`, `bench_mixed`).
+
+### 2026-12 expansion (+420 verified permissive files, +118.3 MiB)
+
+Added deduplicated (SHA-256) permissive/public-domain files under `corpus/permissive/`:
+`wsdot_road_bridge_elec/` (244), `ezdxf_samples/` (104), `acadsharp_extra/` (39),
+`maiyulao_synthetic/` (20), `gis_estonia_maaruum/` (7), `autodesk_xref_office/` (3),
+`mlightcad_extra/` (2), and `autodesk_fixtures_extra/` (1). See
+`corpus/permissive/ATTRIBUTION.md` for per-source licenses and attribution terms.
 - **`scripts/fetch_restricted_corpus.sh`** — materializes those 168 files by cloning
   each upstream repo at the exact pinned commit used in the benchmark.
 - **`scripts/`** — the benchmark harness: batch runners, QCAD comparison worker,
