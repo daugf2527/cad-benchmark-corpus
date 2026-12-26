@@ -7,7 +7,7 @@ software (DWG/DXF), assembled during a comparative audit of
 
 ## Contents
 
-- **`corpus/permissive/`** — 140 initial DWG files (plus 420 verified permissive DWGs/DXFs added in 2026-12) redistributable under permissive licenses
+- **`corpus/permissive/`** — 126 initial DWG files (plus 420 verified permissive DWGs/DXFs added in 2026-12) redistributable under permissive licenses
   (MIT / Apache-2.0 / CC0 / vendor-official samples), organized by source.
   See `corpus/permissive/ATTRIBUTION.md`.
 - **`corpus/client-production/`** — real production drawings contributed by the
@@ -56,7 +56,7 @@ python3 scripts/analyze.py
 | Source | Files | License/ redistribution |
 |---|---|---|
 | libredwg test data | 144 | fetch script (GPL project) |
-| go-cad | 57 | Apache-2.0, included |
+| go-cad | 43 | Apache-2.0, included (upstream `lw_*` LibreDWG copies excluded) |
 | public manifest (acadsharp/autodesk/mlightcad) | 20 | MIT/official samples, included |
 | batchplot-plugin | 24 | MIT, included |
 | DwgIO | 19 | MIT, included |
@@ -64,7 +64,7 @@ python3 scripts/analyze.py
 | autocad-library | 8 | CC0, included |
 | misc small sources | 26 | mixed, see manifests |
 
-Plus 4 client-production drawings (in `corpus/client-production/`).
+Plus 3 client-production drawings (in `corpus/client-production/`).
 
 ## License
 
